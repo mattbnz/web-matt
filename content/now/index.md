@@ -1,6 +1,6 @@
 ---
 title: Now
-date: 2025-04-15
+date: 2026-12-15
 
 contactsidebar: true
 ---
@@ -17,11 +17,9 @@ to [realise its potential as a tool of growth]({{< relref "2023-08-16-oncall-opp
 
 ## Community
 
-* I'm an active member, and the treasurer for the [Hamilton Land Search and Rescue group](https://hsar.org.nz/). We work with the NZ Police to locate and assist missing parties
+* I'm an active member of, and the membership coordinator for the [Hamilton Land Search and Rescue group](https://hsar.org.nz/). We work with the NZ Police to locate and assist missing parties
   around the Waikato. Typically that's been primarily hunters or trampers who have become lost or injured in the backcountry (bush), but increasingly our services are also used
   in more urban environments and the "urban fringe" to assist individuals (such as those with dementia or autism) who are missing from their loved ones.
-
-* I'm a member of the board of trustees for Cambridge East School since 2023.
 
 ## Fun
 
