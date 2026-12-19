@@ -18,7 +18,14 @@ module.exports = {
     plugins: [
         require('tailwindcss')(themeDir + 'assets/css/tailwind.config.js'),
         require('autoprefixer')({
-            path: [themeDir]
+            path: [themeDir],
+            // Hugo (v0.161+) runs PostCSS under Node's --permission sandbox.
+            // Without these, browserslist walks up the directory tree past
+            // the project root looking for config/stats files, and the
+            // sandbox denies the reads (ERR_ACCESS_DENIED). Supplying both
+            // explicitly avoids the filesystem lookups entirely.
+            overrideBrowserslist: ['defaults'],
+            stats: {},
         }),
         ...(process.env.HUGO_ENVIRONMENT === 'production' ? [purgecss] : [])
     ]
